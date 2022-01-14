@@ -9,11 +9,10 @@ Date/Location: 14-January-2022 at 8:30pm in Google meet
 
 **Decisions Needed**
 
-
 ================
-*       Decision about the determining how to document the project.
-*  	Decision about the how to solve the conflict issues regarding merging the branches in github.
-*       Decision about the progression of the project as a whole.
+* Decision about the determining how to document the project.
+* Decision about the how to solve the conflict issues regarding merging the branches in github.
+* Decision about the progression of the project as a whole.
 
 **General Items**
 

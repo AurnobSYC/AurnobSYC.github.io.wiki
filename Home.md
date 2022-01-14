@@ -3,10 +3,9 @@ Date/Location: 14-January-2022 at 8:30pm in Google meet
 <br/>
 **Information Updates/Reminders**
 
-
 =============================
-*       We will be discussing issues regarding documentation tools.
-*       We will be discussing about issues regarding merging all the branches.
+* We will be discussing issues regarding documentation tools.
+* We will be discussing about issues regarding merging all the branches.
 
 **Decisions Needed**
 
